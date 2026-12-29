@@ -41,7 +41,7 @@ Toutes ces images sortent du jeu, sans retouche. La plupart viennent de son mode
 - **À pied tout de suite, si l'on préfère.** On choisit un lieu, on y apparaît, et un vaisseau vient se poser devant soi quand il y a la place.
 - **Des milieux différents** : jungle, savane, forêts, taïga, toundra, déserts, montagnes, glaciers, canyons, grottes.
 - **Une météo commune.** Nuages en volume, orages, cyclones, pluie, neige. Tous les joueurs voient le même ciel, et l'hôte peut le commander.
-- **Des vaisseaux à plusieurs sièges**, avec une vraie mécanique de vol, qui se cassent selon le choc.
+- **Des vaisseaux à plusieurs sièges**, avec une vraie mécanique de vol, qui se cassent selon le choc. Lancés dans une forêt, ils brisent les arbres au passage. Tous les joueurs voient la même épave, au même endroit.
 - **Du feu** qui gagne l'herbe sèche, que le vent pousse et qu'une rivière arrête.
 - **Le jeu à plusieurs**, sur le même réseau ou par Internet.
 
@@ -54,7 +54,7 @@ Toutes ces images sortent du jeu, sans retouche. La plupart viennent de son mode
 
 ## Jouer
 
-Le téléchargement est dans les [versions publiées](../../releases) : prenez seulement `Odyssee.exe`. Ce lanceur installe le jeu, puis le tient à jour. Si la page est vide, c'est que la première version n'est pas encore sortie.
+Le téléchargement est dans les [versions publiées](../../releases) : prenez seulement `Odyssee.exe`. Ce lanceur installe le jeu, puis le tient à jour.
 
 Le jeu est en essai privé. Le lanceur demande un code d'accès, donné par l'auteur.
 
