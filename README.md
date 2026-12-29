@@ -38,6 +38,7 @@ Toutes ces images sortent du jeu, sans retouche. La plupart viennent de son mode
 ## Ce qui marche aujourd'hui
 
 - **De l'orbite au sol, d'une traite.** Le relief, les fleuves, les côtes et les forêts vus de l'espace sont ceux où l'on se pose.
+- **À pied tout de suite, si l'on préfère.** On choisit un lieu, on y apparaît, et un vaisseau vient se poser devant soi quand il y a la place.
 - **Des milieux différents** : jungle, savane, forêts, taïga, toundra, déserts, montagnes, glaciers, canyons, grottes.
 - **Une météo commune.** Nuages en volume, orages, cyclones, pluie, neige. Tous les joueurs voient le même ciel, et l'hôte peut le commander.
 - **Des vaisseaux à plusieurs sièges**, avec une vraie mécanique de vol, qui se cassent selon le choc.
