@@ -8,18 +8,28 @@ Le moteur est écrit de zéro en Rust, avec wgpu, sans Unity, Unreal ni Godot. *
 
 ## Images
 
-| | |
-|---|---|
-| ![Une cascade dans la jungle](images/ruisseau.jpg) | ![Rayons de soleil dans le sous-bois](images/sous_bois.jpg) |
-| Un ruisseau dans la jungle | Le sous-bois, au soleil bas |
-| ![Une grande chute vue du ciel](images/chute.jpg) | ![Des pitons calcaires sur une baie](images/baie.jpg) |
-| Une grande chute, à hauteur d'hélicoptère | Une baie et ses pitons |
-| ![Une forêt de feuillus et ses fougères](images/feuillus.jpg) | ![La savane au coucher du soleil](images/savane.jpg) |
-| Une forêt de feuillus | La savane au couchant |
-| ![Un versant de taïga](images/taiga.jpg) | ![L'entrée d'une grotte vue du dedans](images/grotte.jpg) |
-| Un versant de taïga | Le jour à l'entrée d'une grotte |
-| ![Une grotte de glace](images/grotte_glace.jpg) | ![Un cyclone vu de l'orbite](images/cyclone.jpg) |
-| Une grotte de glace | Un cyclone, vu de l'orbite |
+<table>
+<tr>
+<td width="50%"><img src="images/ruisseau.jpg" alt="Une cascade dans la jungle"><br>Un ruisseau dans la jungle</td>
+<td width="50%"><img src="images/sous_bois.jpg" alt="Rayons de soleil dans le sous-bois"><br>Le sous-bois, au soleil bas</td>
+</tr>
+<tr>
+<td width="50%"><img src="images/chute.jpg" alt="Une grande chute vue du ciel"><br>Une grande chute, à hauteur d'hélicoptère</td>
+<td width="50%"><img src="images/baie.jpg" alt="Des pitons calcaires sur une baie"><br>Une baie et ses pitons</td>
+</tr>
+<tr>
+<td width="50%"><img src="images/feuillus.jpg" alt="Une forêt de feuillus et ses fougères"><br>Une forêt de feuillus</td>
+<td width="50%"><img src="images/savane.jpg" alt="La savane au coucher du soleil"><br>La savane au couchant</td>
+</tr>
+<tr>
+<td width="50%"><img src="images/taiga.jpg" alt="Un versant de taïga"><br>Un versant de taïga</td>
+<td width="50%"><img src="images/grotte.jpg" alt="L'entrée d'une grotte vue du dedans"><br>Le jour à l'entrée d'une grotte</td>
+</tr>
+<tr>
+<td width="50%"><img src="images/grotte_glace.jpg" alt="Une grotte de glace"><br>Une grotte de glace</td>
+<td width="50%"><img src="images/cyclone.jpg" alt="Un cyclone vu de l'orbite"><br>Un cyclone, vu de l'orbite</td>
+</tr>
+</table>
 
 ![Un vaisseau blanc au-dessus de la planète](images/explorateur.jpg)
 
