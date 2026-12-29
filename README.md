@@ -1,0 +1,60 @@
+# SRME Planetary Engine
+
+![Des tours de pierre au lever du jour, la brume entre elles](images/tours.jpg)
+
+Une planète entière, à l'échelle 1, que l'on rejoint depuis l'orbite sans écran de chargement : on descend dans l'atmosphère, on pose le vaisseau, on en sort et on marche.
+
+Le moteur est écrit de zéro en Rust, avec wgpu, sans Unity, Unreal ni Godot. **Odyssée** est le jeu qui le met à l'épreuve : un space opera à la première personne, seul ou avec des amis. C'est un prototype, et il avance presque chaque jour.
+
+## Images
+
+| | |
+|---|---|
+| ![Une cascade dans la jungle](images/ruisseau.jpg) | ![Rayons de soleil dans le sous-bois](images/sous_bois.jpg) |
+| Un ruisseau dans la jungle | Le sous-bois, au soleil bas |
+| ![Une grande chute vue du ciel](images/chute.jpg) | ![Des pitons calcaires sur une baie](images/baie.jpg) |
+| Une grande chute, à hauteur d'hélicoptère | Une baie et ses pitons |
+| ![Une forêt de feuillus et ses fougères](images/feuillus.jpg) | ![La savane au coucher du soleil](images/savane.jpg) |
+| Une forêt de feuillus | La savane au couchant |
+| ![Un versant de taïga](images/taiga.jpg) | ![L'entrée d'une grotte vue du dedans](images/grotte.jpg) |
+| Un versant de taïga | Le jour à l'entrée d'une grotte |
+| ![Une grotte de glace](images/grotte_glace.jpg) | ![Un cyclone vu de l'orbite](images/cyclone.jpg) |
+| Une grotte de glace | Un cyclone, vu de l'orbite |
+
+![Un vaisseau blanc au-dessus de la planète](images/explorateur.jpg)
+
+Toutes ces images sortent du jeu, sans retouche. La plupart viennent de son mode Cinéma, qui suit la lumière rayon par rayon et prend son temps pour chaque image. En jouant, le rendu est moins fin.
+
+## Ce qui marche aujourd'hui
+
+- **De l'orbite au sol, d'une traite.** Le relief, les fleuves, les côtes et les forêts vus de l'espace sont ceux où l'on se pose.
+- **Des milieux différents** : jungle, savane, forêts, taïga, toundra, déserts, montagnes, glaciers, canyons, grottes.
+- **Une météo commune.** Nuages en volume, orages, cyclones, pluie, neige. Tous les joueurs voient le même ciel, et l'hôte peut le commander.
+- **Des vaisseaux à plusieurs sièges**, avec une vraie mécanique de vol, qui se cassent selon le choc.
+- **Du feu** qui gagne l'herbe sèche, que le vent pousse et qu'une rivière arrête.
+- **Le jeu à plusieurs**, sur le même réseau ou par Internet.
+
+## Ce qui ne va pas encore
+
+- De près, certaines plantes et certains sols trahissent encore l'image de synthèse.
+- Vus d'en haut, les conifères lointains et les contours des côtes manquent de détail.
+- Un groupe d'orages coûte cher en fluidité.
+- Pas encore de combat, de missions ni de personnages à rencontrer.
+
+## Jouer
+
+Le téléchargement est dans les [versions publiées](../../releases) : prenez seulement `Odyssee.exe`. Ce lanceur installe le jeu, puis le tient à jour. Si la page est vide, c'est que la première version n'est pas encore sortie.
+
+Le jeu est en essai privé. Le lanceur demande un code d'accès, donné par l'auteur.
+
+Il faut Windows 10 ou 11 en 64 bits, un processeur avec AVX2 et une carte graphique compatible DirectX 12 ou Vulkan. Le jeu est mis au point sur une GeForce RTX 3060 Ti, en 1920 x 1080.
+
+## Code et droits
+
+Ce dépôt présente le projet et sert à le distribuer. Le code source n'est pas publié. Tous droits réservés sur le jeu, le moteur et les images.
+
+Les bibliothèques libres utilisées et leurs licences sont dans [LICENCES_BIBLIOTHEQUES.txt](LICENCES_BIBLIOTHEQUES.txt).
+
+---
+
+**In English.** A home-made planetary engine written in Rust: one full-scale planet, from orbit to walking on the ground, with no loading screen. *Odyssée* is the first-person space game built on it. Early prototype, in private testing. All pictures come from the game, most of them from its offline Cinema mode.
