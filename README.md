@@ -31,6 +31,8 @@ Le moteur est écrit de zéro en Rust, avec wgpu, sans Unity, Unreal ni Godot. *
 </tr>
 </table>
 
+![Une paroi de grès dans un canyon de désert](images/canyon.jpg)
+
 ![Un vaisseau blanc au-dessus de la planète](images/explorateur.jpg)
 
 Toutes ces images sortent du jeu, sans retouche. La plupart viennent de son mode Cinéma, qui suit la lumière rayon par rayon et prend son temps pour chaque image. En jouant, le rendu est moins fin.
