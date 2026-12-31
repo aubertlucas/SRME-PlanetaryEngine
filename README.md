@@ -29,6 +29,10 @@ Le moteur est écrit de zéro en Rust, avec wgpu, sans Unity, Unreal ni Godot. *
 <td width="50%"><img src="images/grotte_glace.jpg" alt="Une grotte de glace"><br>Une grotte de glace</td>
 <td width="50%"><img src="images/cyclone.jpg" alt="Un cyclone vu de l'orbite"><br>Un cyclone, vu de l'orbite</td>
 </tr>
+<tr>
+<td width="50%"><img src="images/orage.jpg" alt="Un orage au-dessus d'une mer de nuages, le soir"><br>Un orage du soir, au-dessus de la mer de nuages</td>
+<td width="50%"><img src="images/gorges.jpg" alt="Des gorges dans un désert, vues du ciel"><br>Des gorges dans le désert</td>
+</tr>
 </table>
 
 ![Une paroi de grès dans un canyon de désert](images/canyon.jpg)
@@ -41,7 +45,7 @@ Toutes ces images sortent du jeu, sans retouche. La plupart viennent de son mode
 
 - **De l'orbite au sol, d'une traite.** Le relief, les fleuves, les côtes et les forêts vus de l'espace sont ceux où l'on se pose.
 - **À pied tout de suite, si l'on préfère.** On choisit un lieu, on y apparaît, et un vaisseau vient se poser devant soi quand il y a la place.
-- **Des milieux différents** : jungle, savane, forêts, taïga, toundra, déserts, montagnes, glaciers, canyons, grottes.
+- **Des milieux différents** : jungle, savane, forêts, taïga, toundra, déserts, montagnes, glaciers, canyons, grottes, falaises de bord de mer, deltas.
 - **Une météo commune.** Nuages en volume, orages, cyclones, pluie, neige. Tous les joueurs voient le même ciel, et l'hôte peut le commander.
 - **Des vaisseaux à plusieurs sièges**, avec une vraie mécanique de vol, qui se cassent selon le choc. Lancés dans une forêt, ils brisent les arbres au passage. Tous les joueurs voient la même épave, au même endroit.
 - **Du feu** qui gagne l'herbe sèche, que le vent pousse et qu'une rivière arrête.
@@ -50,8 +54,8 @@ Toutes ces images sortent du jeu, sans retouche. La plupart viennent de son mode
 ## Ce qui ne va pas encore
 
 - De près, certaines plantes et certains sols trahissent encore l'image de synthèse.
-- Vus d'en haut, les conifères lointains et les contours des côtes manquent de détail.
-- Un groupe d'orages coûte cher en fluidité.
+- Des feuillages remuent encore un peu quand on marche, surtout dans la taïga et la savane.
+- Les orages et les feux tout proches coûtent cher en fluidité.
 - Pas encore de combat, de missions ni de personnages à rencontrer.
 
 ## Jouer
